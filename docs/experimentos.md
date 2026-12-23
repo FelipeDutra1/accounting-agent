@@ -47,7 +47,7 @@
 | papel e toner, R$ 480 | Três opções de subconta | 4.1.01 Material de expediente |
 | água e luz, R$ 300 | Não testado | 4.1.02 Energia elétrica |
 
-**Problemas encontrados:**
+**Problemas encontrados:** 
 
 - O plano não tinha conta para água, e o modelo classificou tudo em Energia elétrica, sem avisar.
 - O código 4.1.04 ficou repetido no plano por erro de digitação.
